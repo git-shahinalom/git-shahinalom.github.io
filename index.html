@@ -208,6 +208,7 @@ I am an IT professional with hands-on experience supporting ISP and corporate ne
 </div>
 </section>
 
+
 <!-- PROJECTS -->
 <section class="section section-alt" id="projects">
 <div class="wrap">
@@ -215,38 +216,265 @@ I am an IT professional with hands-on experience supporting ISP and corporate ne
 <div class="section-head">
 <p class="eyebrow">04 / SELECTED WORK</p>
 <h2>Projects & <span>labs</span></h2>
-<p class="section-note">A selection of projects and practical work. Repository and demo links can be added as they are published.</p>
+<p class="section-note">
+Real-world projects, infrastructure deployment and practical engineering experience.
+</p>
 </div>
 
 <div class="project-grid">
 
+<!-- PROJECT 01 -->
 <article class="project-card">
-<div class="project-top"><span>01</span><span class="project-type">NETWORK MANAGEMENT</span></div>
+<div class="project-top">
+<span>01</span>
+<span class="project-type">NETWORK MANAGEMENT</span>
+</div>
 <h3>UniFiControl</h3>
-<p>A centralized Wi-Fi management platform concept for monitoring and managing multiple access points and routers from one dashboard.</p>
-<div class="tags"><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span></div>
+<p>
+A centralized Wi-Fi management platform concept for monitoring
+and managing multiple access points and routers from one dashboard.
+</p>
+<div class="tags">
+<span>FastAPI</span><span>React</span><span>PostgreSQL</span>
+<span>Redis</span><span>Docker</span>
+</div>
 </article>
 
+<!-- PROJECT 02 -->
 <article class="project-card">
-<div class="project-top"><span>02</span><span class="project-type">VIRTUALIZATION</span></div>
+<div class="project-top">
+<span>02</span>
+<span class="project-type">VIRTUALIZATION</span>
+</div>
 <h3>VM Hosting Dashboard</h3>
-<p>A lab-based hosting management dashboard connected with virtualized services and infrastructure monitoring.</p>
-<div class="tags"><span>Proxmox</span><span>Linux</span><span>Docker</span><span>Zabbix</span></div>
+<p>
+A lab-based hosting management dashboard connected with
+virtualized services, server infrastructure and monitoring.
+</p>
+<div class="tags">
+<span>Proxmox</span><span>Linux</span>
+<span>Docker</span><span>Zabbix</span>
+</div>
 </article>
 
+<!-- PROJECT 03 -->
 <article class="project-card">
-<div class="project-top"><span>03</span><span class="project-type">ANDROID DEVELOPMENT</span></div>
+<div class="project-top">
+<span>03</span>
+<span class="project-type">ANDROID DEVELOPMENT</span>
+</div>
 <h3>Bhola Online Seba</h3>
-<p>An Android application project listed in my development experience, alongside other mobile app projects.</p>
-<div class="tags"><span>Android</span><span>Java</span></div>
+<p>
+An Android application project focused on digital services
+and mobile application development.
+</p>
+<div class="tags">
+<span>Android</span><span>Java</span><span>Firebase</span>
+</div>
+</article>
+
+<!-- PROJECT 04 -->
+<article class="project-card featured-project">
+
+<div class="project-top">
+<span>04</span>
+<span class="project-type">JAVA · FULL-STACK · DEVOPS</span>
+</div>
+
+<div class="project-status">
+<span class="status-dot"></span> COMPLETED · SOLO DEVELOPMENT
+</div>
+
+<h3>Library Management System</h3>
+
+<p>
+A full-stack Java web application for managing library catalogues,
+members, book circulation and automated overdue fines.
+Designed, developed and deployed independently across separate
+virtual machines in a private network.
+</p>
+
+<div class="tags">
+<span>Java 17</span>
+<span>Spring Boot 3</span>
+<span>Spring Security</span>
+<span>Spring Data JPA</span>
+<span>Thymeleaf</span>
+<span>MySQL 8</span>
+<span>Docker</span>
+<span>Proxmox VE</span>
+</div>
+
+<div class="project-actions">
+<a href="https://github.com/git-shahinalom/library-management-system"
+target="_blank" rel="noopener noreferrer" class="project-link">
+GitHub Repository ↗
+</a>
+</div>
+
+<details class="project-details">
+<summary>Explore Full Project Details <span>＋</span></summary>
+
+<div class="details-content">
+
+<h4>Project Overview</h4>
+<p>
+<strong>Role:</strong> Solo Developer — Design, Development,
+Deployment and DevOps.
+</p>
+<p>
+<strong>Course:</strong> CSE-3333, Java Programming Lab Final Project.
+</p>
+<p>
+Built to apply core Object-Oriented Programming principles
+in a practical full-stack application and production-style
+virtualized deployment environment.
+</p>
+
+<h4>Key Features</h4>
+<ul>
+<li>Book management: Add, search and delete books with automatic
+tracking of total and available copies.</li>
+<li>Role-based access control for Students, Teachers and Librarians.</li>
+<li>Librarians have full management access; Students and Teachers
+have read-only catalogue and dashboard access.</li>
+<li>Book issue and return workflow with member-specific borrowing
+limits and loan periods.</li>
+<li>Automatic overdue fine calculation.</li>
+<li>Live dashboard displaying books, members, staff and active borrows.</li>
+<li>Secure authentication using BCrypt password hashing and CSRF protection.</li>
+<li>No public self-registration; accounts are created by Librarians.</li>
+<li>Seeded demo database containing 100+ Bengali literature titles
+and 50 sample members.</li>
+</ul>
+
+<h4>Object-Oriented Programming Design</h4>
+
+<div class="oop-grid">
+<div>
+<strong>Encapsulation</strong>
+<p>Private fields and controlled methods such as
+Book.borrowOneCopy() to prevent invalid states.</p>
+</div>
+<div>
+<strong>Abstraction</strong>
+<p>Abstract Person class and LibraryService hiding
+issue, return and fine calculation logic.</p>
+</div>
+<div>
+<strong>Inheritance</strong>
+<p>Student, Teacher and Librarian extend Person,
+using JPA joined-table inheritance.</p>
+</div>
+<div>
+<strong>Polymorphism</strong>
+<p>Member-specific borrowing limits, loan periods
+and security roles resolved through shared methods.</p>
+</div>
+</div>
+
+<h4>Technology Stack</h4>
+<div class="tags">
+<span>Java 17</span><span>Spring Boot 3</span>
+<span>Spring Security</span><span>Spring Data JPA</span>
+<span>Thymeleaf</span><span>MySQL 8</span>
+<span>Docker Compose</span><span>Git</span>
+<span>GitHub</span><span>Proxmox VE</span>
+</div>
+
+<h4>Architecture & Deployment</h4>
+<p>
+The application runs in a Docker container on a dedicated
+Web Server VM and connects to a separate MySQL Database VM.
+Firewall rules restrict database access to the Web Server.
+The application code is maintained in GitHub and deployed
+to the VM using Docker Compose.
+</p>
+
+<div class="architecture">
+<div class="architecture-node">
+<strong>Windows Host</strong>
+<small>VMware Workstation</small>
+</div>
+<div class="architecture-arrow">↓</div>
+<div class="architecture-node">
+<strong>Proxmox VE</strong>
+<small>Virtualization Platform</small>
+</div>
+<div class="architecture-arrow">↓</div>
+
+<div class="architecture-grid">
+
+<div class="architecture-vm">
+<strong>VM 101 · Web Server</strong>
+<small>192.168.88.254</small>
+<span>Docker · Spring Boot App</span>
+</div>
+
+<div class="architecture-vm">
+<strong>VM 103 · Database Server</strong>
+<small>192.168.88.252</small>
+<span>MySQL 8</span>
+</div>
+
+</div>
+
+<div class="architecture-connection">
+Web Server → Restricted Firewall Access → Database
+</div>
+
+<h4>Additional Lab Infrastructure</h4>
+<div class="infra-list">
+<span>VM 102 · FTP — 192.168.88.253</span>
+<span>VM 104 · Monitoring — 192.168.88.251</span>
+<span>VM 105 · Zimbra Mail — 192.168.88.250</span>
+<span>VM 106 · BIND DNS — 192.168.88.247</span>
+</div>
+
+<p class="architecture-note">
+These are additional services in the Proxmox lab environment,
+not direct application dependencies of the Library Management System.
+</p>
+</div>
+
+<h4>Challenges Solved</h4>
+<ul>
+<li>Diagnosed database authentication failures using container logs
+and corrected database credentials.</li>
+<li>Resolved Spring Security 403 errors caused by missing CSRF tokens
+in form submissions by correcting Thymeleaf form actions.</li>
+<li>Identified VPN conflicts as the cause of intermittent VM
+network connectivity issues.</li>
+<li>Recovered web-server disk space by cleaning unused Docker images
+and build cache without affecting persistent service data.</li>
+</ul>
+
+<h4>Project Links</h4>
+<a class="project-link"
+href="https://github.com/git-shahinalom/library-management-system"
+target="_blank" rel="noopener noreferrer">
+View Source Code on GitHub ↗
+</a>
+
+<p class="project-note">
+Project: CSE-3333 · Java Programming Lab Final Project
+</p>
+
+</div>
+</details>
+
 </article>
 
 </div>
 
-<p class="disclaimer">Project descriptions are concise portfolio summaries; add verified repository URLs, screenshots and live demos before publishing project links.</p>
+<p class="disclaimer">
+Explore my practical work across networking, software development,
+virtualization, server administration and DevOps.
+</p>
 
 </div>
 </section>
+
 
 <!-- EDUCATION -->
 <section class="section wrap" id="education">
